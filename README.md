@@ -26,7 +26,40 @@ DgLogiQ Explorer One is a Windows file manager that runs alongside File Explorer
 | **Native file actions** | New, rename, duplicate, cut, copy, paste, move and delete with standard Windows behaviour, plus file properties and an operations queue. |
 | **Drives** | Storage views, drive-aware menus and safe USB eject. |
 | **Appearance** | Light and dark themes, keyboard focus, reduced-motion support and accessible control names. |
+| **Remote locations** | Connect to an FTP server and browse it in its own tab. |
 | **Updates and feedback** | In-app update notifications and **Send Feedback** for bug reports and suggestions. |
+
+---
+
+## See it in action
+
+### Quick Search — from Alt Alt to the opened file
+
+![Quick Search opened with a double tap of Alt, a name typed, and a result opened](media/quick-search.gif)
+
+### Quick View — preview a file with Space
+
+![Explorer One Quick View previewing an image over a folder](media/quick-view.gif)
+
+### Universal Shelf — carry files from one folder to another
+
+![Files shaken onto the Shelf, a different folder opened, and the files dragged out into it](media/universal-shelf.gif)
+
+### Tabs and dual panes, side by side
+
+![Explorer One with several tabs open and two panes side by side](media/tab-view.gif)
+
+### Tree View — expand through nested folders
+
+![The Explorer One folder tree expanding through nested folders](media/tree-view.gif)
+
+### Folder colours
+
+![Folders in Explorer One being given different colours](media/folder-colors.gif)
+
+### A remote location open in its own tab
+
+![Connecting to an FTP server and browsing it in a tab](media/ftp.gif)
 
 ---
 
