@@ -66,7 +66,7 @@ DgLogiQ Explorer One is a Windows file manager that runs alongside File Explorer
 ## System requirements
 
 - Windows 11, 64-bit (x64).
-- .NET 8 Desktop Runtime (x64). If it is missing, the installer downloads and installs it from Microsoft. This step needs an internet connection.
+- .NET 10 Desktop Runtime (x64). If it is missing, the installer downloads and installs it from Microsoft. This step needs an internet connection.
 - Microsoft Edge WebView2 Runtime for PDF and HTML previews. Most Windows 11 PCs already have it. Explorer One warns you if it is missing.
 - An internet connection for activation. After activation, Explorer One keeps working offline for up to 7 days between licence checks.
 - One device per beta licence key.
@@ -88,6 +88,8 @@ After you confirm your email, we send you your **free beta licence key** and the
 
 ### 3. Download the installer
 
+Current version: **1.9.43 Beta**.
+
 Download the installer (`ExplorerOne_v<version>.exe`) from the link in the email, from the official page, or from this repository's [Releases](https://github.com/MrKumaarism/Explorer-one/releases) page.
 
 ### 4. Run the installer
@@ -97,7 +99,7 @@ The beta installer is **not code-signed yet**, so Windows SmartScreen may show *
 1. Select **More info**.
 2. Check that the app name is the Explorer One installer you downloaded (`ExplorerOne_v<version>.exe`).
 3. Select **Run anyway**.
-4. Follow the installer steps. If the .NET 8 Desktop Runtime is missing, the installer gets it from Microsoft.
+4. Follow the installer steps. If the .NET 10 Desktop Runtime is missing, the installer gets it from Microsoft.
 
 ### 5. Activate
 
