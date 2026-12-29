@@ -88,7 +88,7 @@ After you confirm your email, we send you your **free beta licence key** and the
 
 ### 3. Download the installer
 
-Current version: **1.9.43 Beta**.
+Current version: **1.9.44 Beta**.
 
 Download the installer (`ExplorerOne_v<version>.exe`) from the link in the email, from the official page, or from this repository's [Releases](https://github.com/MrKumaarism/Explorer-one/releases) page.
 
